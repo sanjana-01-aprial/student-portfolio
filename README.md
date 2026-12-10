@@ -35,5 +35,5 @@ GitHub → CodePipeline → CodeBuild → Amazon S3 → CodeDeploy → EC2 → L
 - AWS CI-CD PIPELINE PROJECT.pptx
 
 ## Author
-**Sanjana Medisetti**
+**Dasari Pavani SuryaKumari**
 MCA Student
